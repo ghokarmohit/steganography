@@ -1,0 +1,21 @@
+# Project report (excluded by request)
+CS REPORT.docx
+~$*.docx
+
+# Python cache & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE & OS files
+.vscode/
+.vs/
+.idea/
+.DS_Store
+Thumbs.db
